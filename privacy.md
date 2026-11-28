@@ -9,4 +9,4 @@ Baqi stores all data only on your device.
 
 Effective date: 1 October 2026
 
-Questions: privacy@your-email.com
+Questions: heyuigeek@gmail.com
